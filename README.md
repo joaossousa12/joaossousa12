@@ -1,20 +1,29 @@
-<div id="header" align="center">
-  <!-- <img src="https://media2.giphy.com/media/11jacPItBsJDLa/source.gif" width = 125 height = 100> -->
-  <h2> :man_technologist: About Me:</h2>
+<div align="center">
+  <h2>Hi, I'm João 👋</h2>
+  <p>
+    Software engineer from Porto, Portugal, with an MSc in Informatics and Computing Engineering
+    from <a href="https://sigarra.up.pt/feup/en/web_page.inicial">FEUP</a>, University of Porto.
+  </p>
 </div>
 
-<div id="intro" align="center">
-  <p> Student at <a href="https://sigarra.up.pt/feup/pt/web_page.inicial">FEUP</a> of the University of Porto, and i'm doing a Master's Degree in Informatics and Computing Engineering (<a href="https://sigarra.up.pt/feup/en/CUR_GERAL.CUR_VIEW?pv_ano_lectivo=2024&pv_origem=CUR&pv_tipo_cur_sigla=M&pv_curso_id=22862">MEIC</a>). </p>
+### What I've been working on
+
+- 🚌 **EventGPT** (MSc thesis): a generative transformer that simulates bus trips and predicts arrival delays, built with real data from Porto's bus network.
+- 🩺 **HFPT @ INESC TEC**: a cross-platform Electron + React desktop app for healthcare professionals to analyze muscle-signal data.
+- 💉 **VAXPRED @ INESC TEC**: an Angular + FastAPI platform for vaccine research, where I integrated an immune-response simulator.
+
+### Tech I use most
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+<div align="center">
+  <img src="metrics.languages.svg">
 </div>
-
-<div id="stats" align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaossousa12&theme=dark&include_all_commits=false&count_private=true&layout=compact&hide=CMake,MAKEFILE,Jupyter%20Notebook,TeX">
-</div>
-
-<!-- <div id="languages_tools" align="center">
-  <img src="https://img.shields.io/badge/Operating System-MacOS-informational?style=flat&logo=Apple&logoColor=white&color=FFFFFF">
-  <img src="https://img.shields.io/badge/Tools for coding -Git-informational?style=flat&logo=Git&logoColor=white&color=4293F2">
-  <img src="https://img.shields.io/badge/Editors-Visual Studio Code -informational?style=flat&logo=visual-studio-code&logoColor=white&color=42F29E">
-</div> -->
-
-
